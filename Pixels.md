@@ -1,10 +1,10 @@
 Pixels, colloquially referred to as **boxels**, **sandboxels**, or, when a specific element, the name of that element followed by **boxels**, are the main component of **Sandboxels**. There are 351 in the main game, but there are thousands more within the **modifications**.
 
 Table of Contents
-1. [[Categories|Categories]]
-2. [[Behaviors|Behaviors]]
-3. [[Mechanics|Mechanics]]
-4. [[Modification|Modification]]
+1. [Categories](https://github.com/slweeb/sandboxels/wiki/Pixels#categories)
+2. [Behaviors](https://github.com/slweeb/sandboxels/wiki/Pixels#behaviors)
+3. [Mechanics](https://github.com/slweeb/sandboxels/wiki/Pixels#mechanics)
+4. [Modification](https://github.com/slweeb/sandboxels/wiki/Pixels#modification)
 
 ## Categories
 Pixels are organized into **categories** for easier use. Categories in the main game include:
