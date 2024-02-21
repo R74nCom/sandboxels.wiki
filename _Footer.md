@@ -1,0 +1,1 @@
+Read more on the official [Sandboxels Wiki](https://sandboxels.wiki.gg/).
